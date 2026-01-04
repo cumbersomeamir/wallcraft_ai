@@ -1,0 +1,7 @@
+{
+  "name": "WallCraft AI",
+  "description": "A high-performance mobile-first wallpaper generator using Gemini AI to create stunning variations of your artistic visions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
